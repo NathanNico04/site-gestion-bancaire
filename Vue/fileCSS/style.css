@@ -1,0 +1,214 @@
+html {
+    height: auto;
+    padding-top: 0px;
+    --form-control-color: rgb(118, 23, 6);    
+}
+
+body {
+    margin : 0px 0px 0px 0px;
+    margin-bottom:21%;
+    display: inline-block;
+    width: 100%;
+}
+
+.degrade-diagonal {
+    background: linear-gradient(to bottom right,rgb(238, 150, 18), rgba(73, 38, 22, 0.938));
+}
+
+#formLogin{
+    scale: 140% ;
+    width: 25%;
+    margin : auto;
+    margin-top: 200px;
+    margin-bottom: 311px;
+    block-size: 50%;
+}
+
+
+
+#partieCentrale {
+    height: 100%;
+    width: 40%;
+    float:left;
+    margin-left: 100px;
+}
+
+#partiePhp{
+    width: 45%;
+    float: right;
+    margin-right: 100px;
+}
+
+
+header{
+    background: rgb(20, 20, 20);
+    height: 100px;
+    width: 100%;
+    margin-top: 0px;
+}
+
+h1{
+    color: #a6bed9;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 0;
+    padding-top : 20px;
+}
+
+
+
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
+}
+
+
+
+.form-control {
+    font-family: system-ui, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.form-control:focus-within {
+    color: var(--form-control-color);
+}
+
+
+fieldset{
+    border-radius: 5px;
+    margin-left: 10px;
+    border-color: #CCC 1px solid;
+}
+
+fieldset legend{
+    padding: 0px 10px;
+    border-left: #CCC 1px solid;
+    border-right: #CCC 1px solid;
+}
+
+
+
+
+
+input , select {
+    font-size: 14px;
+    border: #CCC 1px solid;
+    transition: all 0.25s linear;
+}
+
+input{
+    border-radius: 3px;
+}
+
+input:focus{
+    box-shadow: 0 0 5px #ed9b64;
+}
+
+input:focus{
+    box-shadow: 0 0 5px #ed9b64;
+}
+
+input[type="radio"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: var(--form-background);
+    margin: 0;
+
+    font: inherit;
+    color: currentColor;
+    width: 1.15em;
+    height: 1.15em;
+    border: 0.15em solid currentColor;
+    border-radius: 50%;
+    transform: translateY(-0.050em);
+
+    display: grid;
+    place-content: center;
+}
+
+input[type="radio"]::before {
+    content: "";
+    width: 0.65em;
+    height: 0.65em;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: 120ms transform ease-in-out;
+    box-shadow: inset 1em 1em var(--form-control-color);
+    background-color: CanvasText;
+}
+
+input[type="radio"]:checked::before {
+    transform: scale(1);
+}
+
+input[type="radio"]:focus {
+    outline: max(2px, 0.15em) solid currentColor;
+    outline-offset: max(2px, 0.15em);
+}
+
+input[type="text"] ,input[type="date"],select{
+    display: grid;
+}
+
+input[type="submit"], input[type="reset"],input[type="button"]{
+    width: auto;
+    background-color:rgba(160, 160, 160, 0.938);
+    font: #fff;
+    letter-spacing: 1px;
+    border-radius: 1px;
+    transition: all 0.2s linear;
+    margin-bottom: 20px;
+    border-color: #DDEEFF 1px solid;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover{
+    background-color: rgba(169, 67, 20, 0.938);
+    font: #414A51;
+    box-shadow: 0 0 5px rgba(73, 38, 22, 0.938);
+}
+
+input:not([type = "submit"]){
+    box-shadow: 0 0 5px #ec7c13;
+    display: grid;
+    
+}
+
+
+label{
+    font: #fff;
+    width: 15%;
+    padding-right: 1%;
+    margin-left: 3%;
+    text-align: right;
+    display: inline;
+}
+
+label:not(#pas_de_style){
+    border-radius: 3px;
+}
+
+label:hover{
+    font-weight: bold;
+}
+
+
+
+p{
+    text-align: justify;
+}
+
+
+.pas_de_style{
+    background: none;
+}
+
+
+
+
+
+
+
+
+ 

@@ -1,0 +1,29 @@
+body{
+    background-color: #2c2c2c;
+}
+
+#formLogin{
+    scale: 140% ;
+    width: 25%;
+    margin : auto;
+    margin-top: 200px;
+    block-size: 50%;
+}
+
+fieldset{
+    background-color: #373737;
+    color : #fbada8;
+}
+
+label {
+    color: rgb(247, 221, 221);
+}
+
+input {
+    border-radius: 5px;
+    background-color: rgb(166, 165, 165);
+}
+
+input[type="submit"] {
+    background-color: white;
+}
